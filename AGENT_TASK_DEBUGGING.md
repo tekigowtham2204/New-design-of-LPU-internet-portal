@@ -45,7 +45,9 @@ Agent tasks typically create pull requests with detailed descriptions. The PR de
 
 ## Common Agent Task Commands
 
-While the specific `gh agent-task` command syntax may vary, here are typical operations:
+**Note:** The commands below are hypothetical examples based on the problem statement. Agent task commands may not be available in all GitHub CLI versions. Please consult your GitHub CLI documentation for the actual commands available in your environment.
+
+While the specific `gh agent-task` command syntax may vary, here are typical operations that might be available:
 
 - `gh agent-task list` - List recent agent tasks
 - `gh agent-task view <id>` - View task details
@@ -75,8 +77,9 @@ The specific task ID `41168435-77f0-483a-8521-d99bd39f0c3f` referenced in this r
 ## Related Resources
 
 - [GitHub CLI Documentation](https://cli.github.com/)
-- [GitHub Copilot Documentation](https://docs.github.com/en/copilot)
+- [GitHub Copilot Documentation](https://docs.github.com/en/copilot) - Note: Specific agent task documentation may be limited or under active development
 - Repository Pull Requests: Check recent PRs for agent task activity
+- GitHub CLI Extensions: Some agent functionality may be provided through CLI extensions
 
 ---
 
